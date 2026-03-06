@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Question For You</title>
+
+<style>
+body{
+font-family: Arial;
+text-align:center;
+background:#ffd6e0;
+padding-top:80px;
+}
+
+.box{
+background:white;
+padding:40px;
+margin:20px auto;
+width:320px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+button{
+padding:10px 20px;
+margin:10px;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+}
+
+.yes{
+background:#ff4d6d;
+color:white;
+}
+
+.no{
+background:#555;
+color:white;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h2 id="courtQuestion">Can I court you?</h2>
+
+<button class="yes" onclick="courtYes()">Yes</button>
+<button class="no" onclick="courtNo()">No</button>
+
+</div>
+
+<div class="box">
+
+<h2>Can I be your boyfriend?</h2>
+
+<button class="yes" onclick="bfYes()">Yes</button>
+<button class="no" onclick="bfNo()">No</button>
+
+</div>
+
+<script>
+
+function courtYes(){
+alert("yay! Na pindot mo na wala ng bawian 😝");
+}
+
+function courtNo(){
+document.getElementById("courtQuestion").innerText="Can I court you?";
+alert("Try again 😝");
+}
+
+function bfYes(){
+alert("hi rea akin kana 😜");
+}
+
+function bfNo(){
+alert("tsk");
+}
+
+</script>
+
+</body>
+</html>
